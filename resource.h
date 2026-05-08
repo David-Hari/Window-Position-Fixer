@@ -1,0 +1,5 @@
+
+#define ID_TRAY_SAVE    1001
+#define ID_TRAY_RESTORE 1002
+#define ID_TRAY_EXIT    1003
+#define IDI_MAIN_ICON   101
